@@ -1,0 +1,2201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KEM Cargo · Plano de Aceleração de Marketing · Junho 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter+Tight:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --red-deep: #8B0000;
+    --red-kem: #B91C1C;
+    --red-bright: #DC2626;
+    --red-soft: #FCA5A5;
+    --cream: #FAF7F2;
+    --paper: #F5F0E8;
+    --ink: #1A1A1A;
+    --ink-soft: #4A4A4A;
+    --ink-light: #757575;
+    --line: rgba(26, 26, 26, 0.12);
+    --line-strong: rgba(26, 26, 26, 0.25);
+    --serif: 'Fraunces', Georgia, serif;
+    --sans: 'Inter Tight', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', monospace;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--sans);
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.6;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  /* ===== NAV ===== */
+  nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background: rgba(250, 247, 242, 0.92);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--line);
+    padding: 1rem 0;
+  }
+
+  .nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav-logo {
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: 1.25rem;
+    letter-spacing: -0.02em;
+    color: var(--red-kem);
+  }
+
+  .nav-logo span {
+    color: var(--ink);
+    font-weight: 400;
+    font-style: italic;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    transition: color 0.2s;
+    position: relative;
+  }
+
+  .nav-links a:hover { color: var(--red-kem); }
+
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--red-kem);
+    transition: width 0.3s;
+  }
+
+  .nav-links a:hover::after { width: 100%; }
+
+  @media (max-width: 768px) { .nav-links { display: none; } }
+
+  /* ===== HERO ===== */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 8rem 2rem 4rem;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, var(--cream) 0%, var(--paper) 100%);
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: -10%;
+    width: 60%;
+    height: 100%;
+    background:
+      repeating-linear-gradient(
+        -45deg,
+        var(--red-kem) 0px,
+        var(--red-kem) 40px,
+        transparent 40px,
+        transparent 80px
+      );
+    opacity: 0.04;
+  }
+
+  .hero-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-meta {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    margin-bottom: 3rem;
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+  }
+
+  .hero-meta::before {
+    content: '';
+    width: 60px;
+    height: 1px;
+    background: var(--red-kem);
+  }
+
+  .hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(3rem, 8vw, 7rem);
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -0.04em;
+    margin-bottom: 2rem;
+    max-width: 1100px;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--red-kem);
+  }
+
+  .hero h1 .underline {
+    text-decoration: underline;
+    text-decoration-color: var(--red-kem);
+    text-decoration-thickness: 4px;
+    text-underline-offset: 8px;
+  }
+
+  .hero-subtitle {
+    font-size: 1.25rem;
+    color: var(--ink-soft);
+    max-width: 700px;
+    margin-bottom: 4rem;
+    line-height: 1.5;
+  }
+
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 2rem;
+    padding-top: 3rem;
+    border-top: 1px solid var(--line);
+    max-width: 900px;
+  }
+
+  .stat-number {
+    font-family: var(--serif);
+    font-size: 2.5rem;
+    font-weight: 500;
+    color: var(--red-kem);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 0.8rem;
+    color: var(--ink-light);
+    margin-top: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  /* ===== SECTION BASE ===== */
+  section {
+    padding: 6rem 2rem;
+    position: relative;
+  }
+
+  .container { max-width: 1400px; margin: 0 auto; }
+
+  .section-label {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--red-kem);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .section-label::before {
+    content: '';
+    width: 30px;
+    height: 1px;
+    background: var(--red-kem);
+  }
+
+  .section-title {
+    font-family: var(--serif);
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    margin-bottom: 1.5rem;
+    max-width: 900px;
+  }
+
+  .section-title em {
+    font-style: italic;
+    color: var(--red-kem);
+  }
+
+  .section-intro {
+    font-size: 1.15rem;
+    color: var(--ink-soft);
+    max-width: 720px;
+    margin-bottom: 4rem;
+    line-height: 1.6;
+  }
+
+  /* ===== CONQUISTAS ===== */
+  .achievements {
+    background: var(--ink);
+    color: var(--cream);
+  }
+
+  .achievements .section-label { color: var(--red-soft); }
+  .achievements .section-label::before { background: var(--red-soft); }
+  .achievements .section-intro { color: rgba(250, 247, 242, 0.75); }
+
+  .achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 4rem;
+  }
+
+  .ach-card {
+    border: 1px solid rgba(250, 247, 242, 0.15);
+    padding: 2.5rem 2rem;
+    transition: all 0.3s;
+    position: relative;
+  }
+
+  .ach-card:hover {
+    border-color: var(--red-soft);
+    background: rgba(252, 165, 165, 0.05);
+  }
+
+  .ach-card-channel {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--red-soft);
+    margin-bottom: 1.5rem;
+  }
+
+  .ach-card h3 {
+    font-family: var(--serif);
+    font-size: 1.6rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+  }
+
+  .ach-card-base {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--red-soft);
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(250, 247, 242, 0.1);
+  }
+
+  .ach-card-opportunity {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(250, 247, 242, 0.5);
+    margin-bottom: 0.75rem;
+  }
+
+  .ach-card-next {
+    font-size: 0.95rem;
+    color: rgba(250, 247, 242, 0.9);
+    line-height: 1.6;
+  }
+
+  /* ===== QUICK WINS ===== */
+  .quickwins {
+    background: var(--paper);
+  }
+
+  .wins-list {
+    display: grid;
+    gap: 1px;
+    background: var(--line);
+    margin-top: 3rem;
+    border: 1px solid var(--line);
+  }
+
+  .win-item {
+    background: var(--cream);
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: 80px 1fr auto;
+    gap: 2rem;
+    align-items: center;
+    transition: background 0.2s;
+  }
+
+  .win-item:hover { background: white; }
+
+  .win-number {
+    font-family: var(--serif);
+    font-size: 3rem;
+    font-weight: 300;
+    color: var(--red-kem);
+    line-height: 1;
+    font-style: italic;
+  }
+
+  .win-content h4 {
+    font-family: var(--serif);
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+  }
+
+  .win-content p {
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+  }
+
+  .win-meta {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--ink-light);
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .win-meta strong {
+    color: var(--red-kem);
+    display: block;
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+  }
+
+  @media (max-width: 768px) {
+    .win-item {
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    .win-meta { text-align: left; }
+  }
+
+  /* ===== PILLARS ===== */
+  .pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 4rem;
+  }
+
+  .pillar {
+    padding: 2.5rem 2rem;
+    border-top: 3px solid var(--red-kem);
+    background: white;
+    position: relative;
+    transition: transform 0.3s;
+  }
+
+  .pillar:hover { transform: translateY(-4px); }
+
+  .pillar-percent {
+    font-family: var(--serif);
+    font-size: 4rem;
+    font-weight: 300;
+    color: var(--red-kem);
+    line-height: 1;
+    margin-bottom: 1rem;
+    font-style: italic;
+  }
+
+  .pillar h4 {
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+  }
+
+  .pillar p {
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+  }
+
+  .pillar-where {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--ink-light);
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+  }
+
+  /* ===== CALENDAR ===== */
+  .calendar { background: var(--paper); }
+
+  .week {
+    margin-bottom: 4rem;
+    background: white;
+    border: 1px solid var(--line);
+    overflow: hidden;
+  }
+
+  .week-header {
+    background: var(--red-kem);
+    color: var(--cream);
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .week-header h3 {
+    font-family: var(--serif);
+    font-size: 1.75rem;
+    font-weight: 500;
+    font-style: italic;
+  }
+
+  .week-header .week-dates {
+    font-family: var(--mono);
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    background: rgba(255,255,255,0.15);
+    padding: 0.4rem 1rem;
+    border-radius: 2px;
+  }
+
+  .week-theme {
+    background: var(--cream);
+    padding: 1rem 2rem;
+    font-family: var(--serif);
+    font-style: italic;
+    color: var(--ink-soft);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .post {
+    padding: 2rem;
+    border-bottom: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 2rem;
+  }
+
+  .post:last-child { border-bottom: none; }
+
+  .post-meta {
+    border-right: 1px solid var(--line);
+    padding-right: 2rem;
+  }
+
+  .post-day {
+    font-family: var(--serif);
+    font-size: 2rem;
+    font-weight: 500;
+    color: var(--red-kem);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+
+  .post-date {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--ink-light);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 1.5rem;
+  }
+
+  .post-channel {
+    display: inline-block;
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    padding: 0.3rem 0.7rem;
+    background: var(--ink);
+    color: var(--cream);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.5rem;
+  }
+
+  .post-channel.linkedin { background: #0A66C2; }
+  .post-channel.instagram { background: #C13584; }
+  .post-channel.google { background: #4285F4; }
+
+  .post-format {
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+    margin-top: 0.5rem;
+  }
+
+  .post-content h4 {
+    font-family: var(--serif);
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+  }
+
+  .post-body {
+    background: var(--paper);
+    padding: 1.5rem;
+    border-left: 3px solid var(--red-kem);
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--ink);
+    white-space: pre-line;
+  }
+
+  .post-cta {
+    margin-top: 1rem;
+    padding: 0.75rem 1rem;
+    background: rgba(185, 28, 28, 0.08);
+    font-size: 0.85rem;
+    color: var(--red-deep);
+    border-left: 2px solid var(--red-kem);
+  }
+
+  .post-cta strong {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+
+  @media (max-width: 768px) {
+    .post {
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    .post-meta {
+      border-right: none;
+      border-bottom: 1px solid var(--line);
+      padding-right: 0;
+      padding-bottom: 1rem;
+    }
+  }
+
+  /* ===== CARROSSEL ===== */
+  .carousel-block {
+    background: white;
+    border: 1px solid var(--line);
+    margin-bottom: 3rem;
+  }
+
+  .carousel-header {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 1.5rem 2rem;
+  }
+
+  .carousel-header h3 {
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    font-style: italic;
+  }
+
+  .carousel-slides {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1px;
+    background: var(--line);
+  }
+
+  .slide {
+    background: white;
+    padding: 1.5rem;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .slide-num {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    color: var(--red-kem);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+  }
+
+  .slide-title {
+    font-family: var(--serif);
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    line-height: 1.2;
+  }
+
+  .slide-text {
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+    line-height: 1.5;
+  }
+
+  /* ===== TEMPLATES ===== */
+  .template-card {
+    background: white;
+    border: 1px solid var(--line);
+    padding: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .template-card h4 {
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+    color: var(--red-kem);
+  }
+
+  .template-card-context {
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+    margin-bottom: 1rem;
+    font-style: italic;
+  }
+
+  .template-text {
+    background: var(--paper);
+    padding: 1.5rem;
+    font-family: var(--sans);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    border-left: 3px solid var(--red-kem);
+    white-space: pre-line;
+  }
+
+  /* ===== ROUTINE ===== */
+  .routine-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 4rem;
+  }
+
+  .routine-card {
+    background: white;
+    padding: 2rem;
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--red-kem);
+  }
+
+  .routine-card-time {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--red-kem);
+    margin-bottom: 0.5rem;
+  }
+
+  .routine-card h4 {
+    font-family: var(--serif);
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+  }
+
+  .routine-card ul {
+    list-style: none;
+    margin-top: 1rem;
+  }
+
+  .routine-card li {
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed var(--line);
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+    position: relative;
+    padding-left: 1.25rem;
+  }
+
+  .routine-card li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--red-kem);
+  }
+
+  /* ===== METRICS ===== */
+  .metrics-table {
+    width: 100%;
+    background: white;
+    border: 1px solid var(--line);
+    border-collapse: collapse;
+    margin-top: 3rem;
+  }
+
+  .metrics-table th {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 1.25rem 1.5rem;
+    text-align: left;
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 500;
+  }
+
+  .metrics-table td {
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.95rem;
+  }
+
+  .metrics-table tr:last-child td { border-bottom: none; }
+
+  .metrics-table td:first-child {
+    font-family: var(--serif);
+    font-weight: 500;
+    color: var(--red-kem);
+  }
+
+  .metrics-table td.goal {
+    font-family: var(--mono);
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  /* ===== ASK ===== */
+  .ask {
+    background: var(--red-kem);
+    color: var(--cream);
+    padding: 8rem 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .ask::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    left: -10%;
+    width: 50%;
+    height: 140%;
+    background: repeating-linear-gradient(
+      45deg,
+      var(--cream) 0px,
+      var(--cream) 60px,
+      transparent 60px,
+      transparent 120px
+    );
+    opacity: 0.06;
+    transform: rotate(-15deg);
+  }
+
+  .ask-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+  }
+
+  .ask .section-label { color: var(--cream); }
+  .ask .section-label::before { background: var(--cream); }
+
+  .ask h2 {
+    font-family: var(--serif);
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 300;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    margin-bottom: 3rem;
+  }
+
+  .ask h2 em {
+    font-style: italic;
+    font-weight: 400;
+  }
+
+  .ask-letter {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 3rem;
+    font-size: 1.1rem;
+    line-height: 1.8;
+  }
+
+  .ask-letter p { margin-bottom: 1.5rem; }
+  .ask-letter p:last-child { margin-bottom: 0; }
+
+  .ask-letter strong {
+    font-weight: 600;
+    border-bottom: 2px solid var(--cream);
+  }
+
+  .ask-signature {
+    margin-top: 3rem;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 1.25rem;
+    opacity: 0.9;
+  }
+
+  .ask-asks {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .ask-item {
+    background: rgba(255,255,255,0.12);
+    padding: 1.5rem;
+    border-left: 3px solid var(--cream);
+  }
+
+  .ask-item-label {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    opacity: 0.7;
+    margin-bottom: 0.5rem;
+  }
+
+  .ask-item-content {
+    font-family: var(--serif);
+    font-size: 1.2rem;
+    font-weight: 500;
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 4rem 2rem 2rem;
+    text-align: center;
+  }
+
+  footer .footer-line {
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    font-style: italic;
+    margin-bottom: 1rem;
+    color: var(--red-soft);
+  }
+
+  footer .footer-meta {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    opacity: 0.6;
+  }
+
+  .highlight {
+    background: linear-gradient(180deg, transparent 60%, var(--red-soft) 60%);
+    padding: 0 0.2rem;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero h1, .hero-subtitle, .hero-stats {
+    animation: fadeUp 0.8s ease-out backwards;
+  }
+
+  .hero h1 { animation-delay: 0.1s; }
+  .hero-subtitle { animation-delay: 0.3s; }
+  .hero-stats { animation-delay: 0.5s; }
+
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-container">
+    <div class="nav-logo">KEM Cargo<span> · Plano Junho 2026</span></div>
+    <ul class="nav-links">
+      <li><a href="#conquistas">Conquistas</a></li>
+      <li><a href="#aceleradores">Aceleradores</a></li>
+      <li><a href="#estrategia">Estratégia</a></li>
+      <li><a href="#calendario">Calendário</a></li>
+      <li><a href="#carrosseis">Carrosséis</a></li>
+      <li><a href="#templates">Templates</a></li>
+      <li><a href="#metricas">Metas</a></li>
+      <li><a href="#pedido">Próximos passos</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-container">
+    <div class="hero-meta">Plano de Aceleração · Marketing & Vendas · Manaus, Junho 2026</div>
+    <h1>
+      A KEM tem <em>tudo</em> para ser<br>
+      a marca de logística <span class="underline">mais forte</span><br>
+      da Zona Franca.
+    </h1>
+    <p class="hero-subtitle">
+      Construímos uma base sólida nos últimos dois anos: identidade visual consistente, presença em três canais ativos, equipe que aparece, conteúdo de marca rodando. Agora é hora de dar o próximo passo — transformar essa base em motor de geração de novos clientes. Esse é o plano para junho.
+    </p>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-number">3</div>
+        <div class="stat-label">Canais digitais<br>ativos hoje</div>
+      </div>
+      <div>
+        <div class="stat-number">12</div>
+        <div class="stat-label">Posts redigidos<br>e prontos</div>
+      </div>
+      <div>
+        <div class="stat-number">30</div>
+        <div class="stat-label">Dias de plano<br>executável</div>
+      </div>
+      <div>
+        <div class="stat-number">R$ 0</div>
+        <div class="stat-label">Em mídia paga<br>(usar o que temos)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONQUISTAS (era diagnostico) ===== -->
+<section id="conquistas" class="achievements">
+  <div class="container">
+    <div class="section-label">01 · Onde estamos hoje</div>
+    <h2 class="section-title">A base <em>já está construída.</em></h2>
+    <p class="section-intro">
+      Antes de falar do próximo passo, vale reconhecer o que a KEM já tem. Em 2 anos de trabalho de marketing, construímos presença ativa, identidade consistente e canais que rodam com regularidade. Cada canal abaixo tem um próximo nível natural — e é nesse próximo nível que o plano de junho vai atuar.
+    </p>
+
+    <div class="achievements-grid">
+      <div class="ach-card">
+        <div class="ach-card-channel">Canal · LinkedIn</div>
+        <h3>Página ativa com identidade definida</h3>
+        <div class="ach-card-base">Empresa presente, conteúdo em vídeo já circulando, equipe aparecendo.</div>
+        <div class="ach-card-opportunity">Próximo nível</div>
+        <div class="ach-card-next">Ativar os perfis pessoais dos sócios e vendedores como porta-vozes da marca. É onde mora a maior conversão B2B do setor logístico — e é território que ainda podemos ocupar.</div>
+      </div>
+
+      <div class="ach-card">
+        <div class="ach-card-channel">Canal · Instagram</div>
+        <h3>Identidade visual forte e consistente</h3>
+        <div class="ach-card-base">Feed coeso, paleta KEM aplicada, presença em eventos como a Intermodal documentada.</div>
+        <div class="ach-card-opportunity">Próximo nível</div>
+        <div class="ach-card-next">Equilibrar o conteúdo institucional (que já fazemos bem) com mais conteúdo técnico e cases — o que constrói autoridade junto ao decisor B2B e atrai a multinacional do PIM.</div>
+      </div>
+
+      <div class="ach-card">
+        <div class="ach-card-channel">Canal · Google Meu Negócio</div>
+        <h3>Cadastro ativo e nota máxima</h3>
+        <div class="ach-card-base">5 estrelas em todas as avaliações recebidas. Cliente que avaliou, recomendou.</div>
+        <div class="ach-card-opportunity">Próximo nível</div>
+        <div class="ach-card-next">Amplificar o volume de avaliações pedindo ativamente para clientes atuais — cada nova avaliação 5 estrelas melhora nosso ranking nas buscas locais por "agente de cargas Manaus".</div>
+      </div>
+
+      <div class="ach-card">
+        <div class="ach-card-channel">Canal · Site institucional</div>
+        <h3>Site no ar com proposta clara</h3>
+        <div class="ach-card-base">Estrutura pronta, serviços apresentados, posicionamento da marca definido.</div>
+        <div class="ach-card-opportunity">Próximo nível</div>
+        <div class="ach-card-next">Migrar para domínio próprio (kemcargo.com.br) — passo natural agora que a marca está madura, reforça percepção corporativa junto à multinacional.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACELERADORES (era correções) ===== -->
+<section id="aceleradores" class="quickwins">
+  <div class="container">
+    <div class="section-label">02 · Aceleradores Rápidos</div>
+    <h2 class="section-title">Cinco movimentos <em>de baixo esforço</em> que multiplicam resultado.</h2>
+    <p class="section-intro">
+      Esses cinco passos somam alguns dias de trabalho, praticamente zero custo, e potencializam tudo que vem depois. São o tipo de ajuste que aproveita ao máximo o trabalho de marca já feito e prepara o terreno para o conteúdo de junho gerar leads de verdade.
+    </p>
+
+    <div class="wins-list">
+      <div class="win-item">
+        <div class="win-number">01</div>
+        <div class="win-content">
+          <h4>Domínio próprio — kemcargo.com.br</h4>
+          <p>Reforço natural de marca corporativa, ajuda o site a aparecer mais bem ranqueado e fortalece a percepção junto ao decisor multinacional.</p>
+        </div>
+        <div class="win-meta">
+          <strong>R$ 40/ano</strong>
+          Registro.br · 1 dia
+        </div>
+      </div>
+
+      <div class="win-item">
+        <div class="win-number">02</div>
+        <div class="win-content">
+          <h4>Conectar site ao Google Meu Negócio</h4>
+          <p>Vínculo direto que aumenta tráfego qualificado vindo das buscas locais e melhora a posição da KEM nas pesquisas por logística em Manaus.</p>
+        </div>
+        <div class="win-meta">
+          <strong>R$ 0</strong>
+          10 minutos
+        </div>
+      </div>
+
+      <div class="win-item">
+        <div class="win-number">03</div>
+        <div class="win-content">
+          <h4>Campanha de avaliações com clientes atuais</h4>
+          <p>Aproveitar a base de clientes satisfeitos para amplificar nossa presença nas buscas. Cada nova avaliação 5 estrelas melhora nosso ranking e atrai novos contatos orgânicos.</p>
+        </div>
+        <div class="win-meta">
+          <strong>R$ 0</strong>
+          Template pronto na seção 6
+        </div>
+      </div>
+
+      <div class="win-item">
+        <div class="win-number">04</div>
+        <div class="win-content">
+          <h4>Posicionamento focado em Zona Franca de Manaus</h4>
+          <p>Reforçar nas taglines e bios o ângulo onde temos vantagem competitiva real: especialistas em ZFM. Conecta com o cliente ideal (multinacional do PIM) e nos diferencia da concorrência nacional.</p>
+        </div>
+        <div class="win-meta">
+          <strong>R$ 0</strong>
+          1 hora aplicando
+        </div>
+      </div>
+
+      <div class="win-item">
+        <div class="win-number">05</div>
+        <div class="win-content">
+          <h4>Mapeamento de origem dos clientes atuais</h4>
+          <p>Levantamento com os vendedores: como os últimos clientes chegaram à KEM? Esse dado vira ouro estratégico — mostra quais canais já performam e onde concentrar esforço.</p>
+        </div>
+        <div class="win-meta">
+          <strong>R$ 0</strong>
+          3 horas com o time
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ESTRATÉGIA - PILARES ===== -->
+<section id="estrategia">
+  <div class="container">
+    <div class="section-label">03 · Pilares de Conteúdo</div>
+    <h2 class="section-title">A evolução natural <em>do que já fazemos.</em></h2>
+    <p class="section-intro">
+      Nossa identidade visual e tom de voz já estão definidos — esse é nosso ativo. O plano de junho amplifica isso com uma rotação de cinco pilares de conteúdo, mantendo nossa cara e adicionando ângulos que conversam diretamente com o decisor B2B que queremos atrair.
+    </p>
+
+    <div class="pillars-grid">
+      <div class="pillar">
+        <div class="pillar-percent">40%</div>
+        <h4>Educação Técnica</h4>
+        <p>Drawback, RECOF, PPB, Ex-Tarifário, mudanças na SUFRAMA. Conteúdo que o decisor de comex salva, compartilha com o time e consulta depois.</p>
+        <div class="pillar-where">LinkedIn · Carrossel IG</div>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-percent">20%</div>
+        <h4>Bastidores</h4>
+        <p>Nossa operação em movimento — equipe trabalhando, processo na prática. Reforça que somos operação real e técnica.</p>
+        <div class="pillar-where">Reels IG · Vídeo LinkedIn</div>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-percent">15%</div>
+        <h4>Cases & Prova</h4>
+        <p>Resultados de clientes com números reais — redução de tempo de liberação, economia gerada. Prova social com substância.</p>
+        <div class="pillar-where">LinkedIn · Card IG</div>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-percent">15%</div>
+        <h4>Voz do Dono</h4>
+        <p>Posts no LinkedIn pessoal dos sócios, trazendo opinião sobre o setor. 20 anos de bagagem viram autoridade individual — que volta para a marca.</p>
+        <div class="pillar-where">LinkedIn pessoal</div>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-percent">10%</div>
+        <h4>Cultura & Equipe</h4>
+        <p>Continuação do que já fazemos bem — humanizar a marca. Mantemos a dose equilibrada para fortalecer cada post de cultura.</p>
+        <div class="pillar-where">Instagram · Stories</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CALENDÁRIO ===== -->
+<section id="calendario" class="calendar">
+  <div class="container">
+    <div class="section-label">04 · Calendário Editorial</div>
+    <h2 class="section-title">Junho de 2026 · <em>dia por dia, post por post.</em></h2>
+    <p class="section-intro">
+      Doze posts no LinkedIn, doze no Instagram, quatro no Google Meu Negócio. Cada um com formato, tema, texto sugerido e CTA definidos. Tudo pronto para executar — basta o sinal verde.
+    </p>
+
+    <!-- SEMANA 1 -->
+    <div class="week">
+      <div class="week-header">
+        <h3>Semana 01 · "Logística inteligente para o 2º semestre"</h3>
+        <div class="week-dates">01 — 07 de junho</div>
+      </div>
+      <div class="week-theme">Abertura comercial do mês — captar atenção do decisor que está planejando importações do 2º semestre.</div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Seg</div>
+          <div class="post-date">01 · Junho</div>
+          <div class="post-channel google">Google Meu Negócio</div>
+          <div class="post-format">Post + foto operação</div>
+        </div>
+        <div class="post-content">
+          <h4>Abertura de mês — chamada comercial</h4>
+          <div class="post-body">Junho começou. E para quem importa para a Zona Franca de Manaus, agora é o momento de planejar o 2º semestre com inteligência.
+
+Na KEM Cargo, ajudamos indústrias do Polo Industrial a otimizar lead time, reduzir custos logísticos e aproveitar melhor os regimes aduaneiros da ZFM.
+
+20 anos. 47 países. Operação local em Manaus.
+
+Fale com a nossa equipe.</div>
+          <div class="post-cta"><strong>CTA</strong>Botão "Ligar" do GMN destacado</div>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Ter</div>
+          <div class="post-date">02 · Junho</div>
+          <div class="post-channel linkedin">LinkedIn</div>
+          <div class="post-format">Carrossel · 8 slides<br>Ver Carrossel #1 abaixo</div>
+        </div>
+        <div class="post-content">
+          <h4>5 erros que indústrias do PIM cometem ao importar componentes</h4>
+          <div class="post-body">As importações do Polo Industrial de Manaus cresceram 5,7% no primeiro trimestre de 2026 — só em março foram US$ 1,3 bilhão em compras internacionais (dados do CIEAM/SUFRAMA).
+
+Esse crescimento é uma ótima notícia. Mas, na prática, ele também expõe falhas que custam caro às indústrias. Erros que vemos todo mês na operação.
+
+Reunimos os 5 mais comuns — e como evitar cada um deles.
+
+👇 Confira no carrossel.
+
+Sua operação tem algum desses gargalos? Comenta aqui ou chama no inbox.
+
+#ZonaFrancaDeManaus #ComercioExterior #LogisticaInternacional #PoloIndustrialDeManaus</div>
+          <div class="post-cta"><strong>CTA</strong>Comentário ou DM. Coletar respostas para criar conteúdo futuro.</div>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Ter</div>
+          <div class="post-date">02 · Junho</div>
+          <div class="post-channel instagram">Instagram</div>
+          <div class="post-format">Carrossel adaptado<br>Mesmo conteúdo do LinkedIn</div>
+        </div>
+        <div class="post-content">
+          <h4>5 erros ao importar para a ZFM (versão IG)</h4>
+          <div class="post-body">Sua importação está saindo mais cara do que deveria?
+
+Listamos os 5 erros mais comuns que indústrias do Polo Industrial de Manaus cometem ao importar componentes — e que custam tempo e dinheiro.
+
+Salva esse post para consultar depois 📌
+
+#KEMCargo #ZonaFrancaDeManaus #Importacao #Manaus #PoloIndustrial #Logistica</div>
+          <div class="post-cta"><strong>CTA</strong>"Salve este post" — gera melhor sinal de algoritmo que curtida</div>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Qui</div>
+          <div class="post-date">04 · Junho</div>
+          <div class="post-channel linkedin">LinkedIn (perfil do dono)</div>
+          <div class="post-format">Post de texto puro</div>
+        </div>
+        <div class="post-content">
+          <h4>Voz do dono — opinião sobre o setor</h4>
+          <div class="post-body">Em 20 anos de comércio exterior, vi muita coisa mudar.
+
+Mudou regulação. Mudou tecnologia. Mudou o perfil dos clientes. Mudou até o que se chama de "ágil".
+
+Mas uma coisa nunca mudou: cliente quer previsibilidade.
+
+Não importa se é frete aéreo, marítimo, multimodal. Não importa se a carga é eletroeletrônica, química ou bens duráveis. O que define um operador logístico é a capacidade de cumprir o que prometeu.
+
+Na KEM Cargo, isso virou método. Cada operação tem um responsável dedicado, SLA de resposta em até [X horas] e relatório de status semanal.
+
+Simples assim.
+
+Quem trabalha com importação sabe: o problema raramente é o frete em si. É o que acontece nas horas em que ninguém te responde.</div>
+          <div class="post-cta"><strong>FORMATO</strong>Constrói autoridade pessoal — não pede ação direta</div>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Sáb</div>
+          <div class="post-date">06 · Junho</div>
+          <div class="post-channel linkedin">LinkedIn + Instagram</div>
+          <div class="post-format">Imagem + texto · Gancho 05/06 Meio Ambiente</div>
+        </div>
+        <div class="post-content">
+          <h4>Logística sustentável — gancho do Dia do Meio Ambiente</h4>
+          <div class="post-body">Logística sustentável não é discurso. É processo.
+
+Anteontem foi o Dia Mundial do Meio Ambiente. E em vez de postar uma frase bonita sobre o planeta, preferimos compartilhar três coisas concretas que fazemos na operação para reduzir impacto:
+
+1. Consolidação de cargas — menos viagens, menos emissão. Quando faz sentido para o cliente, reunimos múltiplas operações em um mesmo embarque.
+
+2. Otimização de rotas — escolha de modal e roteamento com critério ambiental, não só de custo. Nem sempre o caminho mais barato é o melhor.
+
+3. Parceiros certificados — preferência por agentes e transportadores com programa de redução de emissões.
+
+Sustentabilidade em logística internacional é difícil. Mas começa por escolhas pequenas, repetidas, em cada operação.
+
+#LogisticaSustentavel #ComercioExterior #KEMCargo</div>
+          <div class="post-cta"><strong>VALIDAR</strong>Confirmar com a operação quais práticas a KEM efetivamente faz antes de publicar</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEMANA 2 -->
+    <div class="week">
+      <div class="week-header">
+        <h3>Semana 02 · "Por dentro da Zona Franca de Manaus"</h3>
+        <div class="week-dates">08 — 14 de junho</div>
+      </div>
+      <div class="week-theme">Aprofundamento técnico — assumir o lugar de especialista no nicho onde temos vantagem competitiva real.</div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Ter</div>
+          <div class="post-date">09 · Junho</div>
+          <div class="post-channel linkedin">LinkedIn (Artigo)</div>
+          <div class="post-format">Article longo<br>1.200-1.500 palavras<br>Perfil do dono</div>
+        </div>
+        <div class="post-content">
+          <h4>Drawback × RECOF × Ex-Tarifário: qual regime aduaneiro faz mais sentido para sua indústria na ZFM?</h4>
+          <div class="post-body">Toda indústria do Polo Industrial de Manaus já se fez essa pergunta. E quase sempre a resposta vem incompleta — porque cada regime tem nuances que dependem do segmento, do volume e do tipo de operação.
+
+[ABRIR COM CONTEXTO — POR QUE O ARTIGO IMPORTA]
+O Polo Industrial de Manaus segue em expansão. Dados do CIEAM mostram que as importações cresceram 5,7% no primeiro trimestre de 2026 frente ao mesmo período de 2025. Eletroeletrônicos, duas rodas e bens de informática puxam o crescimento. E em todos esses segmentos, a escolha do regime aduaneiro certo pode representar diferença de 10% a 25% no custo total da operação.
+
+[SEÇÃO 1 — DRAWBACK]
+O que é, para quem serve, quando faz sentido, principais armadilhas.
+
+[SEÇÃO 2 — RECOF / RECOF-SPED]
+Diferenças do Drawback, vantagens de fluxo, requisitos de habilitação.
+
+[SEÇÃO 3 — EX-TARIFÁRIO]
+Para que tipo de bem, como pleitear, prazos realistas.
+
+[SEÇÃO 4 — INTEGRAÇÃO COM OS INCENTIVOS DA ZFM]
+Como cada regime conversa (ou conflita) com a redução de II, IPI e PIS/COFINS da ZFM.
+
+[FECHAMENTO]
+Não existe regime "melhor". Existe o regime certo para o seu segmento, sua escala e seu fluxo. Na KEM Cargo, fazemos esse diagnóstico antes de cada novo cliente entrar.
+
+Se sua operação ainda não passou por essa análise, vale conversar.
+
+[ASSINATURA DO DONO]</div>
+          <div class="post-cta"><strong>FORMATO</strong>Artigo longo no LinkedIn (não post). Tempo de produção: ~6h. Gera tráfego orgânico por meses.</div>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Ter</div>
+          <div class="post-date">09 · Junho</div>
+          <div class="post-channel instagram">Instagram</div>
+          <div class="post-format">Reels · 30-45s<br>Apresentador: colaborador<br>(o do vídeo "Air or Sea")</div>
+        </div>
+        <div class="post-content">
+          <h4>3 coisas que todo importador da ZFM precisa saber em 2026</h4>
+          <div class="post-body">[ROTEIRO DO REELS]
+
+Cena 1 (0-3s) — Apresentador olhando para câmera:
+"Você importa para a Zona Franca de Manaus? Três coisas que você precisa saber agora."
+
+Cena 2 (3-15s) — Texto na tela enquanto fala:
+"PRIMEIRO: As importações do PIM cresceram 5,7% no primeiro trimestre. Significa mais concorrência por capacidade de frete. Quem planeja antes, paga menos."
+
+Cena 3 (15-27s):
+"SEGUNDO: A escolha do regime aduaneiro pode reduzir até 25% do custo da sua operação. Drawback, RECOF, Ex-Tarifário — qual cabe no seu caso?"
+
+Cena 4 (27-40s):
+"TERCEIRO: Operador logístico em Manaus é diferente de operador em São Paulo te atendendo. A geografia importa. A vistoria SUFRAMA importa. O fuso horário importa."
+
+Cena 5 (40-45s) — Câmera close:
+"Quer entender como a KEM Cargo pode otimizar sua operação? Link na bio."
+
+[LEGENDA DO POST]
+3 coisas que mudam a operação de quem importa para a ZFM em 2026 ⬆️
+
+Comenta qual delas é a sua maior dor hoje.
+
+#ZonaFrancaDeManaus #Importacao #ComexBR</div>
+          <div class="post-cta"><strong>CTA</strong>Direcionar para WhatsApp via bio</div>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Qui</div>
+          <div class="post-date">11 · Junho</div>
+          <div class="post-channel linkedin">LinkedIn</div>
+          <div class="post-format">Case anônimo + dados<br>Texto + 1 imagem</div>
+        </div>
+        <div class="post-content">
+          <h4>Case real — Redução em [X]% no tempo de liberação de um cliente eletroeletrônico</h4>
+          <div class="post-body">Em [mês/ano], uma indústria do Polo Industrial de Manaus do segmento de eletroeletrônicos nos procurou com um problema claro:
+
+Tempo médio de liberação alfandegária: 14 dias.
+Meta interna: 8 dias.
+Impacto: linha de produção parada por falta de componentes 2x por trimestre.
+
+Fizemos um diagnóstico completo da operação. Identificamos três pontos:
+
+1. Documentação chegava à equipe de despacho em paralelo, não antes da carga. Resultado: tempo perdido em conferência.
+
+2. Não havia comunicação direta entre o agente internacional e o despachante local. Cada operação virava telefone sem fio.
+
+3. PLI SUFRAMA estava sendo iniciado depois do embarque, não antes.
+
+Mudamos o fluxo. Centralizamos a comunicação na KEM. Antecipamos o PLI. Padronizamos a documentação prévia.
+
+Resultado em 90 dias:
+→ Tempo médio de liberação: de 14 para 6 dias.
+→ Linha de produção: nenhuma parada por componente desde então.
+→ Custo operacional: redução de 18%.
+
+O cliente segue conosco há [X] anos.
+
+Operações como essa são o que esperamos de cada cliente que entra. Não porque "atendemos com excelência" — todo mundo diz isso. Mas porque temos método.
+
+Quer que sua operação passe por esse mesmo diagnóstico? Mande mensagem.
+
+#LogisticaInternacional #ZFM #ComercioExterior #PIM</div>
+          <div class="post-cta"><strong>CTA</strong>"Mande mensagem" — DM direta para o vendedor de plantão</div>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Qui</div>
+          <div class="post-date">11 · Junho</div>
+          <div class="post-channel instagram">Instagram</div>
+          <div class="post-format">Carrossel "antes e depois"<br>3 slides visuais</div>
+        </div>
+        <div class="post-content">
+          <h4>De 14 para 6 dias — o que mudou na operação</h4>
+          <div class="post-body">[SLIDE 1]
+Antes: 14 dias
+Depois: 6 dias
+O que mudou? ➡️
+
+[SLIDE 2]
+Cliente: indústria eletroeletrônica do PIM
+Problema: linha de produção parando por falta de componentes
+Diagnóstico KEM: 3 pontos no fluxo
+
+[SLIDE 3]
+✓ Documentação antecipada
+✓ Comunicação centralizada
+✓ PLI SUFRAMA antes do embarque
+= -57% no tempo · -18% no custo
+
+[LEGENDA]
+Caso real (cliente preservado). Esse é o tipo de operação que entrega a KEM Cargo.
+
+Sua operação tem tempo de liberação acima de 7 dias? Vale conversar. Link na bio.
+
+#KEMCargo #ZonaFrancaDeManaus #Importacao</div>
+          <div class="post-cta"><strong>CTA</strong>Salvar e compartilhar — formato pensado para isso</div>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Sáb</div>
+          <div class="post-date">13 · Junho</div>
+          <div class="post-channel linkedin">LinkedIn + Instagram</div>
+          <div class="post-format">Foto + texto curto<br>Cultura/equipe</div>
+        </div>
+        <div class="post-content">
+          <h4>Cultura — equipe KEM</h4>
+          <div class="post-body">Quem cuida da sua operação na KEM Cargo.
+
+Logística internacional é, antes de qualquer coisa, gente. Gente que conhece a operação do cliente, que sabe ler um documento antes que ele vire problema, que atende às 22h quando uma carga precisa de decisão.
+
+Esse é o time da KEM em Manaus. [Nº de pessoas]. [Anos médios de casa]. Cada um responsável por carteira própria de clientes.
+
+Quando você fala com a KEM, você sabe com quem está falando. E ele sabe da sua operação.
+
+[Foto da equipe — não posada de estúdio, foto real de dia de trabalho]</div>
+          <div class="post-cta"><strong>FREQUÊNCIA</strong>Dose equilibrada — cultura forte, sem ser o foco principal</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEMANA 3 -->
+    <div class="week">
+      <div class="week-header">
+        <h3>Semana 03 · "Balanço do 1º semestre e tendências"</h3>
+        <div class="week-dates">15 — 21 de junho</div>
+      </div>
+      <div class="week-theme">Posicionar a KEM como leitora do mercado — quem analisa tendências é especialista, não fornecedor.</div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Ter</div>
+          <div class="post-date">16 · Junho</div>
+          <div class="post-channel linkedin">LinkedIn</div>
+          <div class="post-format">Post + infográfico<br>Dados reais SUFRAMA/CIEAM</div>
+        </div>
+        <div class="post-content">
+          <h4>Panorama do 1º semestre de 2026 no comex do Amazonas</h4>
+          <div class="post-body">O Polo Industrial de Manaus fechou o primeiro semestre de 2026 em alta.
+
+Números do Painel Econômico do Amazonas (CIEAM/SUFRAMA):
+
+📈 +5,7% nas importações do PIM no 1º trimestre, frente ao mesmo período de 2025.
+💵 US$ 1,3 bilhão em compras internacionais só em março de 2026 — 10% acima de março do ano passado.
+🏭 Eletroeletrônicos e bens de informática puxando o crescimento (módulos de cristal líquido, processadores, placas-mãe).
+🧪 Setor químico ampliando importação de paládio.
+🧱 Termoplástico crescendo em polipropileno.
+
+O que isso diz para quem importa?
+
+Três sinais práticos:
+
+1. A indústria está se preparando para um 2º semestre forte. Quem planeja embarque agora, garante capacidade e melhores condições.
+
+2. Setores de maior valor agregado (eletrônicos, informática) lideram. Operação mais técnica, mais sensível a tempo de liberação.
+
+3. Mesmo com tensões geopolíticas internacionais, o PIM mantém estabilidade. Vantagem competitiva real para quem opera daqui.
+
+Na KEM Cargo, esse cenário reforça o que vemos no dia a dia: o cliente que cresce é o que trata logística como decisão estratégica, não como custo a apertar.
+
+Como você está planejando o 2º semestre?
+
+(Fonte: Painel Econômico do Amazonas — CIEAM/SUFRAMA, com base em ComexStat, IBGE e Banco Central)
+
+#PoloIndustrialManaus #ZonaFrancaDeManaus #ComercioExterior</div>
+          <div class="post-cta"><strong>CTA</strong>Pergunta aberta — gera comentários que abrem conversa</div>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Ter</div>
+          <div class="post-date">16 · Junho</div>
+          <div class="post-channel instagram">Instagram</div>
+          <div class="post-format">Carrossel infográfico<br>5 slides</div>
+        </div>
+        <div class="post-content">
+          <h4>PIM em alta — números do 1º semestre 2026</h4>
+          <div class="post-body">[SLIDE 1 — Capa]
+PIM em alta.
+Os números do 1º semestre de 2026.
+
+[SLIDE 2]
++5,7%
+Crescimento das importações do PIM no 1º trimestre vs. 2025
+
+[SLIDE 3]
+US$ 1,3 bi
+Importações em março de 2026 — recorde recente
+
+[SLIDE 4]
+Setores que mais cresceram:
+→ Eletroeletrônicos e informática
+→ Mecânico (placas-mãe)
+→ Termoplástico
+→ Químico
+
+[SLIDE 5]
+O que isso significa para quem importa?
+👉 Capacidade de frete vai apertar
+👉 Quem planeja antes, paga menos
+👉 Logística vira diferencial competitivo
+
+Fonte: CIEAM/SUFRAMA</div>
+          <div class="post-cta"><strong>FORMATO</strong>Infográfico — alta partilhabilidade no IG</div>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Qui</div>
+          <div class="post-date">18 · Junho</div>
+          <div class="post-channel linkedin">LinkedIn (dono)</div>
+          <div class="post-format">Vídeo · 1-2 minutos<br>Gravado no celular</div>
+        </div>
+        <div class="post-content">
+          <h4>"3 tendências que vão impactar quem importa para a ZFM no 2º semestre"</h4>
+          <div class="post-body">[ROTEIRO PARA O DONO GRAVAR — celular, ambiente do escritório, sem produção]
+
+Abertura (0-10s):
+"Oi, sou [nome], diretor da KEM Cargo. Acabamos de fechar o primeiro semestre de 2026 e quero dividir com você três tendências que vão impactar quem importa para a Zona Franca nos próximos seis meses."
+
+Tendência 1 (10-35s):
+"Primeira: capacidade de frete vai apertar. Com o PIM crescendo 5,7% nas importações, e a alta demanda de eletrônicos no segundo semestre, quem deixar para contratar frete em cima da hora vai pagar mais e esperar mais."
+
+Tendência 2 (35-60s):
+"Segunda: a SUFRAMA está acelerando a digitalização de processos. Quem ainda opera com fluxo manual de PLI vai sentir. Vale revisar agora como sua operação se conecta aos sistemas."
+
+Tendência 3 (60-85s):
+"Terceira: regimes aduaneiros voltaram para o centro da conversa. Drawback, RECOF, Ex-Tarifário. Cliente que não revisita esses regimes a cada ano está deixando dinheiro na mesa."
+
+Fechamento (85-100s):
+"Se quiser entender como essas tendências afetam a sua operação, conversa com a gente. Vinte anos no comex me ensinaram uma coisa: o segundo semestre se ganha em junho. Abraço."
+
+[LEGENDA DO POST]
+3 tendências para quem importa para a ZFM no 2º semestre.
+
+[Nome do dono] dividindo o que vemos no dia a dia da KEM Cargo.
+
+Qual dessas tendências mais te impacta? Comenta aqui.
+
+#ZonaFrancaDeManaus #ComercioExterior #LogisticaInternacional</div>
+          <div class="post-cta"><strong>OBSERVAÇÃO</strong>Vídeo do dono converte 3-4x mais que post escrito. Vale a gravação, mesmo informal.</div>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Qui</div>
+          <div class="post-date">18 · Junho</div>
+          <div class="post-channel instagram">Instagram</div>
+          <div class="post-format">Reels · mesmo vídeo<br>cortado em 60s</div>
+        </div>
+        <div class="post-content">
+          <h4>Mesmo vídeo do dono — versão curta para Reels</h4>
+          <div class="post-body">[VERSÃO CORTADA — 60s no máximo]
+
+Manter as 3 tendências, cortar abertura e fechamento longos.
+
+[LEGENDA]
+3 tendências para quem importa para a Zona Franca de Manaus no 2º semestre, direto da KEM Cargo.
+
+Comenta qual te impacta mais 👇
+
+#KEMCargo #ZFM #Importacao #Manaus</div>
+          <div class="post-cta"><strong>FORMATO</strong>Mesmo conteúdo, dois canais — eficiência editorial</div>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Sáb</div>
+          <div class="post-date">20 · Junho</div>
+          <div class="post-channel linkedin">LinkedIn + Instagram</div>
+          <div class="post-format">Sequência de fotos · 1 dia<br>na operação</div>
+        </div>
+        <div class="post-content">
+          <h4>Um dia de operação na KEM Cargo</h4>
+          <div class="post-body">[FORMATO — sequência de 6 fotos do mesmo dia, em ordem cronológica]
+
+7h — Chegada da equipe, primeiros embarques sendo conferidos.
+9h — Reunião de alinhamento com cliente por vídeo.
+11h — Vistoria de carga no porto/aeroporto.
+14h — Despacho aduaneiro, conferência documental.
+16h — Comunicação com agente internacional (fuso horário).
+18h — Status do dia compilado para os clientes.
+
+[LEGENDA]
+Logística internacional não acontece em apresentação de PowerPoint. Acontece aqui, das 7h às 18h (e nos plantões fora desse horário também).
+
+Um dia comum na KEM Cargo, em Manaus.
+
+#PorDentroDaKEM #LogisticaInternacional #ZFM #Manaus</div>
+          <div class="post-cta"><strong>FORMATO</strong>Mostra operação real — reforça que somos operação técnica de verdade</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEMANA 4 -->
+    <div class="week">
+      <div class="week-header">
+        <h3>Semana 04 · "Por que escolher a KEM"</h3>
+        <div class="week-dates">22 — 28 de junho</div>
+      </div>
+      <div class="week-theme">Fechamento comercial do mês — converter audiência construída em conversas reais.</div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Ter</div>
+          <div class="post-date">23 · Junho</div>
+          <div class="post-channel linkedin">LinkedIn</div>
+          <div class="post-format">Post comparativo<br>+ imagem (tabela visual)</div>
+        </div>
+        <div class="post-content">
+          <h4>Operador logístico pequeno × grande × KEM — o que muda na prática</h4>
+          <div class="post-body">Toda indústria do PIM já viveu os dois extremos.
+
+O operador GRANDE: estrutura impressionante, marca conhecida, processos rígidos. Mas o seu contato muda a cada trimestre, e ninguém na empresa sabe o seu nome quando você liga.
+
+O operador PEQUENO: atendimento próximo, decisão rápida, dono atende WhatsApp. Mas falta retaguarda global, e quando a operação cresce, a estrutura não acompanha.
+
+A KEM nasceu para resolver esse impasse.
+
+→ Tamanho que permite atenção: cada cliente tem responsável dedicado, e o dono está acessível.
+→ Estrutura que aguenta crescer: rede em 47 países, 20 anos de operação, time técnico em Manaus.
+→ Sede onde o cliente está: não em São Paulo te atendendo "remotamente". Em Manaus. Do lado.
+
+Não somos os maiores. Não somos os menores. Somos a operação certa para quem importa para a Zona Franca de Manaus.
+
+Se quiser entender se faz sentido para sua operação, manda mensagem.
+
+#LogisticaInternacional #ZFM #ComercioExterior</div>
+          <div class="post-cta"><strong>POSICIONAMENTO</strong>Esse post estabelece o "ponto Goldilocks" da KEM — tamanho ideal</div>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Ter</div>
+          <div class="post-date">23 · Junho</div>
+          <div class="post-channel instagram">Instagram</div>
+          <div class="post-format">Carrossel · 4 slides<br>Comparativo visual</div>
+        </div>
+        <div class="post-content">
+          <h4>Pequeno × Grande × KEM (versão IG)</h4>
+          <div class="post-body">[SLIDE 1] Operador grande, operador pequeno ou KEM?
+
+[SLIDE 2] GRANDE: marca conhecida, mas seu contato muda toda hora.
+
+[SLIDE 3] PEQUENO: atenção próxima, mas estrutura limita crescimento.
+
+[SLIDE 4] KEM: tamanho que permite atenção + estrutura global que aguenta crescer + sede em Manaus.
+
+[LEGENDA]
+Não é sobre ser maior ou menor. É sobre ser o operador certo para o seu tipo de operação.
+
+#KEMCargo #ZonaFrancaDeManaus</div>
+          <div class="post-cta"><strong>CTA</strong>"Comenta qual operador você já teve" — gera engajamento</div>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Qui</div>
+          <div class="post-date">25 · Junho</div>
+          <div class="post-channel linkedin">LinkedIn</div>
+          <div class="post-format">Depoimento de cliente<br>Texto + foto/logo (com autorização)</div>
+        </div>
+        <div class="post-content">
+          <h4>Depoimento real — cliente do segmento [X]</h4>
+          <div class="post-body">"A KEM Cargo opera com a gente desde [ano]. Em [X] anos de parceria, nunca tivemos uma linha de produção parada por falha logística. O time é técnico, conhece a operação da SUFRAMA como ninguém, e quando algo precisa de decisão, temos resposta em horas — não em dias."
+
+— [Nome ou Cargo], [Empresa ou "indústria do segmento eletroeletrônico"]
+
+Depoimentos como esse são o que move uma operação como a nossa. Não somos perfeitos. Mas somos consistentes — e em logística internacional, consistência vale ouro.
+
+Obrigado, [nome ou referência ao cliente], pela parceria.
+
+#KEMCargo #LogisticaInternacional #ZFM</div>
+          <div class="post-cta"><strong>AÇÃO PRÉVIA</strong>Ligar para 3-5 clientes ESTA SEMANA. Pedir depoimento de 2-3 frases.</div>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Qui</div>
+          <div class="post-date">25 · Junho</div>
+          <div class="post-channel instagram">Instagram</div>
+          <div class="post-format">Card visual · depoimento<br>Identidade KEM</div>
+        </div>
+        <div class="post-content">
+          <h4>Depoimento adaptado em card visual</h4>
+          <div class="post-body">[FORMATO]
+Card único, fundo vermelho KEM, aspas grandes, texto do depoimento.
+
+[LEGENDA]
+Quem opera com a KEM Cargo conhece a diferença. Compartilha aqui um depoimento que recebemos esta semana — um dos motivos pelos quais fazemos o que fazemos.
+
+#KEMCargo #ZonaFrancaDeManaus #Importacao</div>
+          <div class="post-cta"><strong>FORMATO</strong>Card simples — alta replicabilidade ao longo dos meses</div>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-meta">
+          <div class="post-day">Sáb</div>
+          <div class="post-date">27 · Junho</div>
+          <div class="post-channel linkedin">LinkedIn + Instagram</div>
+          <div class="post-format">Convite comercial<br>Foco em ação</div>
+        </div>
+        <div class="post-content">
+          <h4>Fechamento de mês — convite direto para conversa</h4>
+          <div class="post-body">Junho está acabando.
+
+Se você está planejando importações para o 2º semestre e quer entender se sua operação atual está otimizada — em tempo, custo e regime aduaneiro — a equipe da KEM Cargo está fazendo análises gratuitas de operação durante a próxima semana.
+
+São 30 minutos de conversa. Sem compromisso. Sem proposta enviada se você não quiser.
+
+O que você sai: um diagnóstico claro de três pontos da sua operação atual que poderiam render mais.
+
+O que pedimos: que você opere ou planeje operar com a Zona Franca de Manaus.
+
+Vagas limitadas (real — temos 8 horários disponíveis essa semana).
+
+Para agendar: comente "EU" aqui ou mande mensagem direta. A equipe entra em contato em até 4 horas úteis.
+
+#KEMCargo #ZonaFrancaDeManaus #ComercioExterior</div>
+          <div class="post-cta"><strong>CTA DIRETO</strong>Mês fecha com chamada comercial. Vagas limitadas geram urgência real (sem mentir).</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CARROSSEL DETALHADO ===== -->
+<section id="carrosseis">
+  <div class="container">
+    <div class="section-label">05 · Roteiros de Carrossel</div>
+    <h2 class="section-title">Quatro carrosséis <em>slide a slide</em>, prontos para o designer.</h2>
+    <p class="section-intro">
+      Carrossel é o formato de maior engajamento orgânico em LinkedIn e Instagram. Os quatro abaixo são os mais estratégicos do mês — basta passar para o designer transformar em arte, seguindo nossa identidade visual já estabelecida.
+    </p>
+
+    <!-- CARROSSEL 1 -->
+    <div class="carousel-block">
+      <div class="carousel-header">
+        <h3>Carrossel #1 — "5 erros que indústrias do PIM cometem ao importar componentes"</h3>
+      </div>
+      <div class="carousel-slides">
+        <div class="slide">
+          <div class="slide-num">Slide 01 · Capa</div>
+          <div class="slide-title">5 erros que indústrias do PIM cometem ao importar componentes</div>
+          <div class="slide-text">Subtítulo: "E como evitar cada um deles em 2026."<br><br>Visual: fundo vermelho KEM, tipografia grande, número "05" em destaque.</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 02 · Erro 1</div>
+          <div class="slide-title">Iniciar o PLI SUFRAMA depois do embarque</div>
+          <div class="slide-text">O PLI deve ser submetido ANTES do embarque, principalmente para itens com anuência de outros órgãos. Iniciar depois custa em média 4-6 dias adicionais de espera.</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 03 · Erro 2</div>
+          <div class="slide-title">Não revisitar o regime aduaneiro anualmente</div>
+          <div class="slide-text">Drawback, RECOF, Ex-Tarifário. Empresas mudam de escala, mas continuam no mesmo regime. Resultado: até 20% de custo desnecessário na conta.</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 04 · Erro 3</div>
+          <div class="slide-title">Comunicação fragmentada entre agente, despachante e indústria</div>
+          <div class="slide-text">Quando cada elo fala com você separadamente, vira telefone sem fio. Tempo perdido em conferência, retrabalho, erros documentais.</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 05 · Erro 4</div>
+          <div class="slide-title">Tratar logística como custo, não como decisão estratégica</div>
+          <div class="slide-text">Cliente que vê frete só como linha de planilha perde oportunidades. Modal, rota, regime e timing são decisões que impactam margem.</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 06 · Erro 5</div>
+          <div class="slide-title">Operar com despachante em São Paulo para carga que entra em Manaus</div>
+          <div class="slide-text">Vistoria SUFRAMA é local. Fuso horário, conhecimento da operação portuária/aeroportuária de Manaus, relacionamento com órgãos: tudo importa.</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 07 · Resumo</div>
+          <div class="slide-title">Resumindo: planejar antes, escolher regime certo, centralizar comunicação, tratar como estratégia, operar local.</div>
+          <div class="slide-text">Os 5 erros se conectam. Resolver um, melhora os outros. Resolver todos, transforma a operação.</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 08 · CTA</div>
+          <div class="slide-title">Sua operação tem algum desses gargalos?</div>
+          <div class="slide-text">Comenta qual é o seu maior desafio — ou chama no inbox.<br><br>KEM Cargo — 20 anos conectando a Zona Franca de Manaus ao mundo.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARROSSEL 2 -->
+    <div class="carousel-block">
+      <div class="carousel-header">
+        <h3>Carrossel #2 — "De 14 para 6 dias" (case anônimo)</h3>
+      </div>
+      <div class="carousel-slides">
+        <div class="slide">
+          <div class="slide-num">Slide 01</div>
+          <div class="slide-title">De 14 para 6 dias</div>
+          <div class="slide-text">Subtítulo: "Como reduzimos o tempo de liberação alfandegária de um cliente eletroeletrônico em 57%."<br><br>Visual: gráfico simples (de 14 → 6).</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 02</div>
+          <div class="slide-title">O cliente</div>
+          <div class="slide-text">Indústria do segmento eletroeletrônico instalada no Polo Industrial de Manaus. Operação de importação semanal de componentes da Ásia.</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 03</div>
+          <div class="slide-title">O problema</div>
+          <div class="slide-text">Tempo médio de liberação: 14 dias. Meta interna: 8 dias. Impacto: linha de produção parada por falta de componentes 2x por trimestre.</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 04</div>
+          <div class="slide-title">O diagnóstico KEM</div>
+          <div class="slide-text">1. Documentação chegava em paralelo à carga.<br>2. Comunicação agente↔despachante fragmentada.<br>3. PLI SUFRAMA iniciado depois do embarque.</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 05</div>
+          <div class="slide-title">A solução</div>
+          <div class="slide-text">→ Documentação antecipada e padronizada.<br>→ Comunicação centralizada na KEM.<br>→ PLI iniciado antes do embarque.</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 06</div>
+          <div class="slide-title">O resultado em 90 dias</div>
+          <div class="slide-text">↓ Tempo de liberação: 14 → 6 dias<br>↓ Custo operacional: -18%<br>↓ Paradas de linha: zero<br><br>Cliente segue com a KEM há [X] anos.</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 07 · CTA</div>
+          <div class="slide-title">Sua operação demora mais que isso?</div>
+          <div class="slide-text">Vale conversar. Análise gratuita: link na bio ou DM aqui.<br><br>KEM Cargo — Especialistas em Zona Franca de Manaus.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARROSSEL 3 -->
+    <div class="carousel-block">
+      <div class="carousel-header">
+        <h3>Carrossel #3 — "PIM em alta: números do 1º semestre 2026"</h3>
+      </div>
+      <div class="carousel-slides">
+        <div class="slide">
+          <div class="slide-num">Slide 01</div>
+          <div class="slide-title">PIM em alta.</div>
+          <div class="slide-text">Subtítulo: "Os números do 1º semestre de 2026 — e o que mudam para quem importa."</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 02</div>
+          <div class="slide-title">+5,7%</div>
+          <div class="slide-text">Crescimento das importações do Polo Industrial de Manaus no 1º trimestre de 2026 vs. mesmo período de 2025.</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 03</div>
+          <div class="slide-title">US$ 1,3 bilhão</div>
+          <div class="slide-text">Volume importado pelo PIM somente em março de 2026 — 10% acima de março/2025.</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 04</div>
+          <div class="slide-title">Setores que puxam o crescimento</div>
+          <div class="slide-text">→ Eletroeletrônicos e bens de informática<br>→ Mecânico (placas-mãe)<br>→ Termoplástico (polipropileno)<br>→ Químico (paládio)</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 05</div>
+          <div class="slide-title">O que isso significa para quem importa?</div>
+          <div class="slide-text">1. Capacidade de frete vai apertar no 2º semestre.<br>2. Quem planeja antes, paga menos.<br>3. Logística vira diferencial competitivo, não custo.</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 06 · CTA</div>
+          <div class="slide-title">Sua operação está planejada para esse cenário?</div>
+          <div class="slide-text">A KEM Cargo está aceitando 8 análises gratuitas de operação esta semana. Link na bio.<br><br>Fonte: CIEAM/SUFRAMA · Painel Econômico do Amazonas</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARROSSEL 4 -->
+    <div class="carousel-block">
+      <div class="carousel-header">
+        <h3>Carrossel #4 — "Pequeno × Grande × KEM"</h3>
+      </div>
+      <div class="carousel-slides">
+        <div class="slide">
+          <div class="slide-num">Slide 01</div>
+          <div class="slide-title">Operador grande, operador pequeno — ou KEM?</div>
+          <div class="slide-text">Subtítulo: "O que muda na prática para quem importa para a ZFM."</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 02</div>
+          <div class="slide-title">Operador GRANDE</div>
+          <div class="slide-text">✓ Estrutura impressionante<br>✓ Marca conhecida<br>✗ Seu contato muda toda hora<br>✗ Processos rígidos<br>✗ Você é mais um na carteira</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 03</div>
+          <div class="slide-title">Operador PEQUENO</div>
+          <div class="slide-text">✓ Atendimento próximo<br>✓ Decisão rápida<br>✗ Sem retaguarda global<br>✗ Estrutura limita crescimento<br>✗ Sem expertise técnica profunda</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 04</div>
+          <div class="slide-title">A KEM Cargo</div>
+          <div class="slide-text">✓ Tamanho que permite atenção (cliente tem nome)<br>✓ Estrutura global (47 países, 300+ parceiros)<br>✓ 20 anos só nesse mercado<br>✓ Sede em Manaus — onde sua operação acontece</div>
+        </div>
+        <div class="slide">
+          <div class="slide-num">Slide 05 · CTA</div>
+          <div class="slide-title">Não é sobre ser maior ou menor.<br>É sobre ser o operador certo para o seu tipo de operação.</div>
+          <div class="slide-text">Conversa com a gente. Link na bio.<br><br>KEM Cargo — Especialistas em Zona Franca de Manaus.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TEMPLATES ===== -->
+<section id="templates" class="quickwins">
+  <div class="container">
+    <div class="section-label">06 · Templates Prontos</div>
+    <h2 class="section-title">Mensagens <em>prontas</em> para amplificar resultado.</h2>
+    <p class="section-intro">
+      Três mensagens, escritas e prontas para usar. Levam dias para gerar resultado: mais avaliações no Google sobem nosso ranking local, depoimentos viram conteúdo, e indicação — nosso canal de mais alta conversão — vira processo, não acaso.
+    </p>
+
+    <div class="template-card">
+      <h4>Template 01 · Pedido de avaliação no Google Meu Negócio</h4>
+      <div class="template-card-context">Enviar para os 15-20 melhores clientes da KEM. Personalizar o [nome] e [referência da operação] antes de enviar.</div>
+      <div class="template-text">Oi [nome], tudo bem?
+
+Aqui é a Kelly, do marketing da KEM Cargo.
+
+Estamos amplificando nossa presença digital e sua avaliação no Google faria muita diferença para quem ainda não nos conhece — e está procurando um parceiro logístico em Manaus.
+
+Você poderia deixar um comentário rápido contando como tem sido a experiência com a KEM? Pode ser bem objetivo, sobre [referência à operação específica, se possível].
+
+Link direto aqui: [LINK DO GOOGLE MEU NEGÓCIO PARA AVALIAÇÃO]
+
+Leva uns 2 minutos. E ajuda demais.
+
+Obrigada!</div>
+    </div>
+
+    <div class="template-card">
+      <h4>Template 02 · Pedido de depoimento para uso em redes sociais</h4>
+      <div class="template-card-context">Enviar para 3-5 clientes selecionados (não os mesmos da avaliação Google, idealmente). Usar depoimentos no post do dia 25/06. Pedir autorização explícita de uso.</div>
+      <div class="template-text">Oi [nome], tudo bem?
+
+Aqui é a Kelly, do marketing da KEM Cargo.
+
+A KEM completou 20 anos e estamos atualizando nossa comunicação — queremos mostrar com mais clareza o tipo de parceria que construímos com clientes como [empresa].
+
+Você toparia compartilhar 2-3 frases sobre nossa parceria? Pode ser sobre [aspecto específico da operação], ou qualquer coisa que represente a experiência de vocês com a gente.
+
+Usaria no LinkedIn e Instagram, com seu nome e o da [empresa] — só publicamos depois da sua aprovação do texto final.
+
+Se preferir áudio ou um vídeo curtinho de celular, também funciona perfeitamente.
+
+Vou ficar muito grata.</div>
+    </div>
+
+    <div class="template-card">
+      <h4>Template 03 · Pedido ativo de indicação</h4>
+      <div class="template-card-context">Para os vendedores enviarem após cada operação bem-sucedida. Indicação é o canal de mais alta conversão da KEM — formalizar o pedido aumenta o volume sem custo.</div>
+      <div class="template-text">[Nome], que bom que fechamos mais essa operação com sucesso. Esse tipo de resultado é o que faz a parceria com vocês ser especial para a gente.
+
+Uma pergunta direta: você conhece outras 2 ou 3 empresas no PIM que poderiam se beneficiar do tipo de operação que entregamos para [empresa]?
+
+Não precisa fazer apresentação nem nada — se quiser, te mando um material curto que você pode encaminhar por WhatsApp, e a gente entra em contato direto.
+
+Para cada cliente fechado por indicação sua, temos um programa de reconhecimento [explicar comissão/benefício].
+
+Topa indicar?</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ROTINA ===== -->
+<section>
+  <div class="container">
+    <div class="section-label">07 · Rotina Operacional</div>
+    <h2 class="section-title">Como executar isso <em>com qualidade e ritmo.</em></h2>
+    <p class="section-intro">
+      Conteúdo de marketing precisa ser produzido em lote para manter consistência. Esta é a rotina semanal e diária que garante que tudo seja entregue no prazo, com qualidade, e sem comprometer outras frentes.
+    </p>
+
+    <div class="routine-grid">
+      <div class="routine-card">
+        <div class="routine-card-time">Última sexta do mês</div>
+        <h4>Planejamento (4h)</h4>
+        <ul>
+          <li>Definir os 12 temas do mês seguinte</li>
+          <li>Roteirizar carrosséis e vídeos</li>
+          <li>Briefing para designer (interno ou freela)</li>
+          <li>Atualizar planilha de calendário</li>
+        </ul>
+      </div>
+
+      <div class="routine-card">
+        <div class="routine-card-time">Toda quarta-feira</div>
+        <h4>Produção (3h)</h4>
+        <ul>
+          <li>Gravar vídeos da semana seguinte</li>
+          <li>Aprovar artes do designer</li>
+          <li>Agendar posts no Meta Business Suite (IG)</li>
+          <li>Agendar posts no LinkedIn (nativo)</li>
+        </ul>
+      </div>
+
+      <div class="routine-card">
+        <div class="routine-card-time">Diariamente · 15-20min</div>
+        <h4>Engajamento</h4>
+        <ul>
+          <li>Responder comentários e DMs (crítico)</li>
+          <li>Postar stories no Instagram</li>
+          <li>5-10 conexões novas no LinkedIn</li>
+          <li>Revisar agendamentos do próximo dia</li>
+        </ul>
+      </div>
+
+      <div class="routine-card">
+        <div class="routine-card-time">Semanalmente · 1h</div>
+        <h4>Análise</h4>
+        <ul>
+          <li>Conferir métricas dos posts da semana</li>
+          <li>Identificar o que performou melhor</li>
+          <li>Listar leads que chegaram pelo canal</li>
+          <li>Repassar leads para os vendedores</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== METAS ===== -->
+<section id="metricas" class="quickwins">
+  <div class="container">
+    <div class="section-label">08 · Metas de Junho</div>
+    <h2 class="section-title">O que vamos <em>entregar</em> ao final do mês.</h2>
+    <p class="section-intro">
+      Metas concretas e mensuráveis, alinhadas com o objetivo principal de junho: gerar leads qualificados para os vendedores. Tudo é acompanhado semanalmente e reportado no fim do mês.
+    </p>
+
+    <table class="metrics-table">
+      <thead>
+        <tr>
+          <th>Métrica</th>
+          <th>Meta 30 dias</th>
+          <th>Por que importa</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Crescimento da audiência LinkedIn</td>
+          <td class="goal">+30%</td>
+          <td>Audiência B2B qualificada que vê todo nosso conteúdo</td>
+        </tr>
+        <tr>
+          <td>Crescimento da audiência Instagram</td>
+          <td class="goal">+15%</td>
+          <td>Vitrine institucional e alcance regional</td>
+        </tr>
+        <tr>
+          <td>Novas avaliações no Google</td>
+          <td class="goal">+15 avaliações</td>
+          <td>Ranking local — principal porta de entrada orgânica</td>
+        </tr>
+        <tr>
+          <td>Mensagens e DMs recebidas</td>
+          <td class="goal">≥ 15 conversas</td>
+          <td>Conversas iniciadas = leads em formação</td>
+        </tr>
+        <tr>
+          <td>Conexões qualificadas no LinkedIn</td>
+          <td class="goal">100-120 novas</td>
+          <td>Rede de decisores expostos ao nosso conteúdo</td>
+        </tr>
+        <tr>
+          <td>Engajamento médio por post</td>
+          <td class="goal">≥ 3% no LinkedIn</td>
+          <td>Sinal de algoritmo — amplifica nosso alcance orgânico</td>
+        </tr>
+        <tr>
+          <td>Leads enviados para vendedores</td>
+          <td class="goal">≥ 8 qualificados</td>
+          <td>O número que mais importa</td>
+        </tr>
+        <tr>
+          <td>Conversas comerciais agendadas</td>
+          <td class="goal">≥ 4 reuniões</td>
+          <td>Lead que virou oportunidade real</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===== PEDIDO ===== -->
+<section id="pedido" class="ask">
+  <div class="ask-container">
+    <div class="section-label">09 · Próximos Passos</div>
+    <h2>Para começar em <em>1º de junho.</em></h2>
+
+    <div class="ask-letter">
+      <p>Esse plano é a evolução natural do trabalho de marketing que venho conduzindo na KEM nos últimos dois anos. A marca está construída, a identidade está consistente, os canais estão ativos. Agora é hora de transformar essa base em geração consistente de novos clientes.</p>
+
+      <p>O plano não pede investimento em mídia paga. Não pede contratação adicional. Não pede mudança estrutural no comercial. Pede execução focada — com o suporte certo da operação.</p>
+
+      <p>Para arrancar no <strong>1º de junho</strong>, três coisas precisam acontecer:</p>
+    </div>
+
+    <div class="ask-asks">
+      <div class="ask-item">
+        <div class="ask-item-label">Pedido 01</div>
+        <div class="ask-item-content">Sinal verde para executar os 5 aceleradores rápidos (custo total: R$ 40 do domínio)</div>
+      </div>
+      <div class="ask-item">
+        <div class="ask-item-label">Pedido 02</div>
+        <div class="ask-item-content">Acesso aos perfis de LinkedIn dos sócios para publicação de conteúdo (com revisão antes de cada post)</div>
+      </div>
+      <div class="ask-item">
+        <div class="ask-item-label">Pedido 03</div>
+        <div class="ask-item-content">Compromisso dos vendedores em responder leads vindos do marketing em até 4h úteis</div>
+      </div>
+    </div>
+
+    <div class="ask-letter" style="margin-top: 3rem;">
+      <p>Em <strong>30 dias</strong>, eu trago:</p>
+      <p>→ Relatório completo das métricas acima<br>
+      → Leads efetivamente gerados e repassados<br>
+      → Aprendizados sobre o que mais performou<br>
+      → Proposta de plano para julho, com decisão clara: continuar 100% orgânico ou começar a testar investimento em mídia paga</p>
+
+      <p>A KEM construiu 20 anos de operação séria. Já temos uma marca digital com identidade, com voz e com presença. Agora é o momento de fazer essa marca trabalhar mais para o comercial — e esse plano é o caminho.</p>
+
+      <div class="ask-signature">
+        — Kelly<br>
+        Marketing Manager · KEM Cargo
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-line">KEM Cargo — 20 anos conectando a Zona Franca de Manaus ao mundo.</div>
+  <div class="footer-meta">Documento interno · Plano de Aceleração de Marketing · Junho 2026</div>
+</footer>
+
+</body>
+</html>
